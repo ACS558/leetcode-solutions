@@ -11,8 +11,8 @@ class Solution {
         List<List<Integer>> res = new ArrayList<>();
         int n=nums.length;
         Arrays.sort(nums);
-        if(nums[i]>0) break;
         for(int i=0;i<n;i++){
+            if(nums[i]>0) break;
             if(i>0 && nums[i]==nums[i-1]) continue;
            int l=i+1, r=n-1;
            while(l<r){
